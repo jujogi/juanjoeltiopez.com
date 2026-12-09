@@ -50,7 +50,7 @@ export const species = [
     group: "Betta y otros populares",
     type: "fish",
     intro:
-      "Un pez fascinante, pero territorial: solo un macho por acuario, y nada de juntarlo con peces de colas largas o muy coloridos. Dale calentador, un filtro de flujo suave y plantas naturales. ¡Recuerda que no es lo mismo vivir que sobrevivir!",
+      "Un pez fascinante pero territorial: solo un macho por acuario, y nada de juntarlo con peces de colas largas o muy coloridos. Añádele un calentador, un filtro de flujo suave y plantas naturales. ¡Recuerda que no es lo mismo vivir que sobrevivir!",
     temp: [24, 28],
     ph: [6.5, 7.5],
     gh: [5, 15],
@@ -799,13 +799,13 @@ export const species = [
     intro:
       "Lo venden pequeño, pero crece bastante y necesita un acuario alto. Es un pez gregario: tenlo en grupo de 4 a 6, en un acuario grande y alto para que no peleen. Ten en cuenta que de adulto se come a los peces pequeños.",
     temp: [24, 29],
-    ph: [6.0, 7.5],
+    ph: [6.0, 7.0],
     gh: [3, 12],
     minLiters: 150,
     sizeCm: 15,
     minGroup: 4,
     longFins: true,
-    eatsUnderCm: 4,
+    eatsUnderCm: 5.5,
     shrimpRisk: "adultas",
   },
   {
@@ -976,6 +976,7 @@ export const species = [
     minLiters: 300,
     sizeCm: 30,
     minGroup: 1,
+    aggressive: true,
     eatsUnderCm: 12,
     shrimpRisk: "adultas",
     snailRisk: "todos",

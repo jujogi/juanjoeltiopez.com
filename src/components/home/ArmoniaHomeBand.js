@@ -31,9 +31,9 @@ import SpeciesThumbnail from "@/components/compatibilidad/SpeciesThumbnail";
 
 const TRACKING_ID = "home_armonia";
 
-// Vista previa con un resultado real: el mismo que da la herramienta para ese ejemplo
-const Preview = () => {
-  const { liters, selection } = armoniaHome.example;
+// Vista previa con un resultado real: el mismo que da la herramienta para ese ejemplo.
+// También la usan las páginas por especie (SpeciesPageView), con su propio ejemplo.
+export const Preview = ({ liters, selection }) => {
   const result = checkCompatibility(selection, liters);
   const verdict = LEVELS[result.level];
 
@@ -203,7 +203,7 @@ export default function ArmoniaHomeBand() {
             ))}
           </Wrap>
         </Box>
-        <Preview />
+        <Preview {...armoniaHome.example} />
       </Grid>
     </Box>
   );

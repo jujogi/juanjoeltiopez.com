@@ -60,7 +60,13 @@ export const trackBlogClick = postTitle => {
  * copiar_enlace · compartir (el menú de compartir del celular; solo si se compartió) ·
  * empezar_de_nuevo · ver_ficha · guia ·
  * tienda (tienda, pais: código ISO como CO, ciudad) · contacto_tienda ·
- * busqueda_sin_resultado · idioma (idioma: es o en, al que cambió)
+ * busqueda_sin_resultado · idioma (idioma: es o en, al que cambió) ·
+ * pagina_especie (especie; origen: ficha o lista, el enlace a la página de la especie desde la
+ * ficha o desde "Las especies más consultadas")
+ *
+ * En las páginas por especie (/armonia-acuatica/<id>): probar_especie (especie; origen: arriba
+ * o abajo, el botón que se tocó) · probar_pareja (especie: la de la página; pareja: la otra,
+ * parámetro nuevo para registrar). Los artículos de esas páginas usan PostCard (trackBlogClick)
  *
  * `especie` y `combo` van siempre en español, aunque la herramienta esté en inglés.
  *

@@ -130,7 +130,7 @@ search, the fit badges and the fichas all read from `species`.
 | `shrimpRisk`                | `"adultas"`: "no" with shrimp. `"crias"`: caution. `"bajo"`: nothing. Fish or snail |
 | `snailRisk`                 | `"todos"`: "no" with every snail. `"pequenos"`: "no" with `smallSnail` snails       |
 | `smallSnail`                | Small snail (Planorbis, Physa) that fish with `snailRisk: "pequenos"` eat           |
-| `breedsInTank: false`       | Shrimp that has no fry to protect (Gamba Amano)                                     |
+| `breedsInTank: false`       | Shrimp with no fry to protect (Amano): a `territorial` fish still gives a caution   |
 | `maxCount`                  | "No" above this quantity                                                            |
 | `minGroup`                  | Caution below this quantity. Also the default quantity when added                   |
 | `unstableGroup: [from, to]` | Caution inside this range (Betta hembra: 2 to 4)                                    |
@@ -175,6 +175,16 @@ optional direct `url`. The ficha groups shops by country, then city; the country
 comes from `Intl.DisplayNames` in the tool's language. Links go out with
 `rel="sponsored"` and the "Tiendas aliadas" label, and item 6 of `app/terminos/page.js`
 describes them. Only JuanJo decides which shops appear.
+
+### Species pages
+
+`/armonia-acuatica/<id>` ("¿Con qué peces puede vivir…?") exists only for the species in
+`speciesPages` (`src/lib/speciesPages.js`), the most consulted ones in Analytics. Each entry has
+`withName` (name with its article), `plural`, a short `text` in JuanJo's voice (`**bold**` and
+`==green==` mark key words) and `posts`. The verdicts come from `checkCompatibility`, so a rule
+change updates the pages too: reread the `text` of the affected species after one. A new entry
+needs nothing else: sitemap, `llms.txt`, the ficha link and "Las especies más consultadas" read
+from `speciesPages`. The pages are Spanish only.
 
 ### Analytics
 

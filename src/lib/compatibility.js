@@ -301,6 +301,18 @@ function shrimpChecks(list, t, names) {
     });
   }
 
+  // Las gambas sin crías (Amano) no tienen el aviso de las crías, pero un pez territorial como el
+  // Betta macho igual las puede perseguir: depende de su temperamento
+  const adultsOnly = shrimp.filter(s => s.breedsInTank === false);
+  const chasers = predators.filter(s => s.territorial && s.shrimpRisk === "crias");
+  if (adultsOnly.length && chasers.length) {
+    checks.push({
+      level: "caution",
+      title: t.chaseShrimp.title(names(chasers), plural(chasers)),
+      detail: t.chaseShrimp.detail(names(chasers), names(adultsOnly)),
+    });
+  }
+
   return checks;
 }
 

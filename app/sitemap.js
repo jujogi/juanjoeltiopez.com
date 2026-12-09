@@ -1,5 +1,6 @@
 import { getAllPosts } from "@/lib/blogData";
 import { getCategories, MIN_POSTS_TO_INDEX } from "@/lib/categories";
+import { speciesPagePath, speciesPages } from "@/lib/speciesPages";
 
 export default function sitemap() {
   const baseUrl = "https://juanjoeltiopez.com";
@@ -36,7 +37,7 @@ export default function sitemap() {
       url: `${baseUrl}/armonia-acuatica`,
       lastModified: new Date(),
       changeFrequency: "monthly",
-      priority: 0.8,
+      priority: 0.9,
     },
     {
       url: `${baseUrl}/ayudame-a-elegir`,
@@ -63,5 +64,13 @@ export default function sitemap() {
       priority: 0.7,
     }));
 
-  return [...staticUrls, ...categoryUrls, ...blogUrls];
+  // Páginas de especie de Armonía Acuática ("¿Con qué peces puede vivir…?")
+  const speciesUrls = speciesPages.map(page => ({
+    url: `${baseUrl}${speciesPagePath(page.id)}`,
+    lastModified: new Date(),
+    changeFrequency: "monthly",
+    priority: 0.7,
+  }));
+
+  return [...staticUrls, ...speciesUrls, ...categoryUrls, ...blogUrls];
 }
