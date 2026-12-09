@@ -12,12 +12,13 @@ import {
   Link,
   SimpleGrid,
 } from "@chakra-ui/react";
-import { AddIcon, MinusIcon, CloseIcon, ChevronDownIcon } from "@chakra-ui/icons";
+import { AddIcon, MinusIcon, CloseIcon, ChevronDownIcon, ChevronRightIcon } from "@chakra-ui/icons";
 import NextLink from "next/link";
 import { formatRange, getSpeciesById } from "@/lib/speciesData";
 import { trackArmonia } from "@/lib/gtm";
 import { formatNeeded } from "@/lib/tankUnits";
 import { speciesPhotos } from "@/lib/speciesPhotos";
+import { getSpeciesPage, speciesPageCopy, speciesPagePath } from "@/lib/speciesPages";
 import { MAX_QTY } from "./useTankSelection";
 import SpeciesThumbnail from "./SpeciesThumbnail";
 import WhereToBuy from "./WhereToBuy";
@@ -35,7 +36,7 @@ const facts = (s, copy, unit, tankLiters) => [
 ];
 
 // Crédito de la foto: las licencias Creative Commons exigen autor, licencia y enlace a la fuente
-const PhotoCredit = ({ photo, copy }) => (
+export const PhotoCredit = ({ photo, copy }) => (
   <Text fontSize="xs" color="dark.textMuted" mt={4}>
     {copy.photo}{" "}
     {photo.source ? (
@@ -82,8 +83,10 @@ export default function SelectedSpeciesCard({
   onRemove,
 }) {
   const [isOpen, setIsOpen] = useState(false);
-  const { copy } = useArmoniaLang();
+  const { lang, copy } = useArmoniaLang();
   const t = copy.ui.card;
+  // La página de la especie es solo en español: el enlace no sale en inglés
+  const page = lang === "es" ? getSpeciesPage(species.id) : null;
   const trackingName = getSpeciesById(species.id).name;
   const photo = speciesPhotos[species.id];
   const detailsId = `ficha-${species.id}`;
@@ -220,6 +223,24 @@ export default function SelectedSpeciesCard({
             </Box>
           ))}
         </SimpleGrid>
+        {page && (
+          <Link
+            as={NextLink}
+            href={speciesPagePath(page.id)}
+            display="inline-flex"
+            alignItems="center"
+            gap={1}
+            mt={4}
+            fontSize="sm"
+            fontWeight="600"
+            color="accent.cyan"
+            onClick={() =>
+              trackArmonia("pagina_especie", { especie: trackingName, origen: "ficha" })
+            }
+          >
+            {speciesPageCopy.fichaLink(page)} <ChevronRightIcon boxSize={4} aria-hidden="true" />
+          </Link>
+        )}
         <WhereToBuy species={species} />
         {photo && <PhotoCredit photo={photo} copy={t} />}
       </Box>

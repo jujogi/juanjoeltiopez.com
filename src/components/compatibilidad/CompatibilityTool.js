@@ -181,17 +181,20 @@ export default function CompatibilityTool() {
   }, [step]);
 
   // Quien llega con especies ya elegidas (desde la home, un artículo o un enlace compartido) va
-  // directo al resultado. Al hidratar, el primer render todavía no tiene la URL: se espera a
-  // que lleguen las especies. Solo pasa una vez, al llegar.
+  // directo al resultado. Desde la página de una especie (&ir=especies) va al buscador, para
+  // sumarle compañeros. Al hidratar, el primer render todavía no tiene la URL: se espera a que
+  // lleguen las especies. Solo pasa una vez, al llegar.
   useEffect(() => {
     if (!isArriving.current) return;
-    if (!new URLSearchParams(window.location.search).get("p")) {
+    const params = new URLSearchParams(window.location.search);
+    if (!params.get("p")) {
       isArriving.current = false;
       return;
     }
     if (!hasSpecies) return;
     isArriving.current = false;
-    resultRef.current?.scrollIntoView({ behavior: "instant" });
+    const target = params.get("ir") === "especies" ? toolRef : resultRef;
+    target.current?.scrollIntoView({ behavior: "instant" });
   }, [hasSpecies]);
 
   const goTo = n => {

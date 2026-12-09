@@ -73,10 +73,13 @@ export const armoniaHome = {
 };
 
 // Enlace a la herramienta; con ids, abre con esas especies ya elegidas (cada una en su grupo mínimo)
-export const armoniaHref = ids =>
-  ids?.length
-    ? `${COMPATIBILIDAD_PATH}?p=${ids.map(id => `${id}:${getSpeciesById(id).minGroup}`).join(",")}`
-    : COMPATIBILIDAD_PATH;
+// y baja al resultado. Con toSearch baja al buscador para sumar más especies (&ir=especies): lo
+// usan las páginas de especie. La herramienta borra ese parámetro de la URL al primer cambio.
+export const armoniaHref = (ids, { toSearch = false } = {}) => {
+  if (!ids?.length) return COMPATIBILIDAD_PATH;
+  const p = ids.map(id => `${id}:${getSpeciesById(id).minGroup}`).join(",");
+  return `${COMPATIBILIDAD_PATH}?p=${p}${toSearch ? "&ir=especies" : ""}`;
+};
 
 // Ejemplos de un toque para quien no sabe por dónde empezar (ids de speciesData.js)
 export const starterCombos = [

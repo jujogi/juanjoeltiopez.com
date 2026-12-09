@@ -132,6 +132,11 @@ const es = {
     detail: (plural, shrimp) =>
       `Lo más probable es que se ${plural ? "coman" : "coma"} muchas crías de ${shrimp}. Las adultas, en un acuario bien plantado, normalmente logran esconderse: entre más musgos y plantas tengas, mejor.`,
   },
+  chaseShrimp: {
+    title: (names, plural) => `${names} ${plural ? "pueden" : "puede"} perseguir a las gambas`,
+    detail: (names, shrimp) =>
+      `${shrimp} no tiene crías que cuidar, pero cada ${names} tiene su propio temperamento: algunos ni miran a las gambas y otros las persiguen sin parar. Dales un acuario bien plantado, obsérvalos los primeros días y ten un plan B.`,
+  },
   eatSnails: {
     title: (names, plural) => `${names} se ${plural ? "comen" : "come"} los caracoles`,
     detail: (plural, snails) =>
@@ -270,6 +275,11 @@ const en = {
     title: names => `${names} may eat the baby shrimp`,
     detail: (plural, shrimp) =>
       `${plural ? "They" : "It"} will most likely eat many of the ${shrimp} babies. In a well-planted tank the adults can usually hide: the more moss and plants you have, the better.`,
+  },
+  chaseShrimp: {
+    title: names => `${names} may chase the shrimp`,
+    detail: (_names, shrimp) =>
+      `${shrimp} have no babies to protect, but each one has its own temperament: some don't even look at shrimp, others chase them non-stop. Give them a well-planted tank, watch them closely for the first few days and have a plan B.`,
   },
   eatSnails: {
     title: (names, plural) => `${names} ${plural ? "eat" : "eats"} snails`,
