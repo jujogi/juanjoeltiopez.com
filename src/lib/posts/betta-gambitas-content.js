@@ -20,7 +20,7 @@ Las gambas adultas, en un acuario bien plantado, normalmente logran esconderse y
 
 ### Del tipo de gambas
 
-Si vas a intentarlo, que sea con **Neocaridinas** (Cherry Red, Bloody Mary, Blue Velvet, Yellow Fire). Las **Caridinas** necesitan agua de ósmosis, un pH entre 5.5 y 6.5 y parámetros muy estables, que no son los que necesita un Betta.
+Si vas a intentarlo, que sea con **Neocaridinas** (Red Cherry, Bloody Mary, Blue Velvet, Yellow Fire). Las **Caridinas** necesitan agua de ósmosis, un pH entre 5.5 y 6.5 y parámetros muy estables, que no son los que necesita un Betta.
 
 ### De los parámetros del agua
 

@@ -50,7 +50,7 @@ export const species = [
     group: "Betta y otros populares",
     type: "fish",
     intro:
-      "Un pez fascinante pero territorial: solo un macho por acuario, y nada de juntarlo con peces de colas largas o muy coloridos. Añádele un calentador, un filtro de flujo suave y plantas naturales. ¡Recuerda que no es lo mismo vivir que sobrevivir!",
+      "Un pez fascinante pero territorial: solo un macho por acuario, y nada de juntarlo con peces de colas largas o muy coloridos. Si vives en un lugar de clima frío, añádele un calentador, un filtro donde puedas regular su caudal y plantas acuáticas. ¡Recuerda que no es lo mismo vivir que sobrevivir!",
     temp: [24, 28],
     ph: [6.5, 7.5],
     gh: [5, 15],
@@ -72,7 +72,7 @@ export const species = [
     group: "Betta y otros populares",
     type: "fish",
     intro:
-      "Es más tranquila que el macho, pero cada una tiene su propio temperamento. Tenla sola o en grupo de 5 o más, en un acuario grande y bien plantado. Con el macho solo se junta para reproducirse.",
+      "Es más tranquila que el macho. Tenla sola o en grupo de 5 o más, en un acuario grande y bien plantado. Con el macho solo debes juntarla si estás pensando en reproducirlos.",
     temp: [24, 28],
     ph: [6.5, 7.5],
     gh: [5, 15],
@@ -104,7 +104,7 @@ export const species = [
     group: "Betta y otros populares",
     type: "fish",
     intro:
-      "No es un pez para pecera redonda: crece mucho, ensucia bastante y es de agua fría. Necesita un acuario grande y no te recomendamos juntarlo con peces tropicales.",
+      "No es un pez de peceras redondas: crece mucho, ensucia bastante y es de agua fría. Necesita un acuario grande y no te recomendamos juntarlo con peces tropicales.",
     temp: [18, 23],
     ph: [7.0, 8.0],
     gh: [8, 20],
@@ -279,7 +279,7 @@ export const species = [
     group: "Tetras",
     type: "fish",
     intro:
-      "Es el tetra que todos conocemos. Es pacífico y de cardumen, así que tenlo en grupo: entre más sean, más tranquilos viven y mejor se ven.",
+      "El tetra más famoso del acuarismo. Es pacífico y de cardumen, así que tenlo en grupo: entre más sean, son más tranquilos y se ven mejor en el acuario.",
     temp: [21, 26],
     ph: [5.5, 7.5],
     gh: [2, 12],
@@ -297,7 +297,7 @@ export const species = [
     group: "Tetras",
     type: "fish",
     intro:
-      "Se parece al neón, pero la franja roja le llega hasta la cabeza. Le gusta el agua más caliente, blanda y ácida, y siempre en cardumen.",
+      "Muy similar al neón, pero se distingue porque su franja roja le recorre todo el cuerpo hasta la cabeza. Prefiere aguas cálidas, blandas y ácidas, y es indispensable mantenerlo en cardumen.",
     temp: [24, 29],
     ph: [5.0, 7.0],
     gh: [1, 8],
@@ -699,7 +699,7 @@ export const species = [
     group: "Vivíparos",
     type: "fish",
     intro:
-      "Colorido, activo y se reproduce con mucha facilidad, así que prepárate para las crías. Le va mejor el agua dura y alcalina que la blanda.",
+      "Colorido, activo y se reproduce con mucha facilidad, así que prepárate para ser abuelo.",
     temp: [22, 28],
     ph: [7.0, 8.0],
     gh: [8, 20],
@@ -797,7 +797,7 @@ export const species = [
     group: "Cíclidos",
     type: "fish",
     intro:
-      "Lo venden pequeño, pero crece bastante y necesita un acuario alto. Es un pez gregario: tenlo en grupo de 4 a 6, en un acuario grande y alto para que no peleen. Ten en cuenta que de adulto se come a los peces pequeños.",
+      "Lo venden pequeño, pero crece bastante y necesita un acuario alto. Es un pez gregario: tenlo en grupo de 4 a 6, en un acuario grande. Ten en cuenta que de adulto puede llegar a comerse a los peces pequeños.",
     temp: [24, 29],
     ph: [6.0, 7.0],
     gh: [3, 12],
@@ -816,7 +816,7 @@ export const species = [
     group: "Cíclidos",
     type: "fish",
     intro:
-      "Un cíclido enano de nuestros llanos, hermoso pero delicado. Necesita agua caliente, blanda y muy limpia.",
+      "Un cíclido enano oriundo de nuestros Llanos, tan vistoso como delicado. Necesita agua cálida y blanda para mantenerse sano.",
     temp: [26, 30],
     ph: [5.0, 7.0],
     gh: [1, 10],
@@ -1319,7 +1319,7 @@ export const species = [
     group: "Peces de fondo",
     type: "fish",
     intro:
-      "Un pez de fondo pacífico que vive en grupo. Usa arena o un sustrato suave para que no se lastime las barbillas.",
+      "Un pez de fondo pacífico que vive en grupo. Utiliza arena o un sustrato suave sin bordes puntiagudos para que no se lastime sus barbillas.",
     temp: [22, 26],
     ph: [6.0, 7.5],
     gh: [2, 15],
@@ -1353,7 +1353,7 @@ export const species = [
     group: "Peces de fondo",
     type: "fish",
     intro:
-      "Un comedor de algas pequeño y muy pacífico. No lo metas en un acuario recién montado: necesita uno maduro, con biofilm y algas para comer.",
+      "Un comedor de algas pequeño y muy pacífico. No lo tengas en un acuario recién montado ya que su dieta se basa en biofilm y algas, en especial las diatomeas.",
     temp: [22, 26],
     ph: [6.0, 7.5],
     gh: [2, 12],
@@ -1524,7 +1524,7 @@ export const species = [
     group: "Gambitas",
     type: "shrimp",
     intro:
-      "Cherry Red, Bloody Mary, Blue Velvet, Yellow Fire… Son las gambitas más resistentes y las que te recomendamos para iniciar.",
+      "Red Cherry, Bloody Mary, Blue Velvet, Yellow Fire… Son las gambitas más resistentes y las que te recomendamos para iniciar.",
     temp: [24, 26],
     ph: [6.5, 7.5],
     gh: [6, 8],

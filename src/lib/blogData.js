@@ -102,7 +102,7 @@ export const blogPosts = [
     faq: [
       {
         q: "¿Qué gambitas son mejores para principiantes?",
-        a: "Las Neocaridinas (Cherry Red, Bloody Mary, Blue Velvet, Yellow Fire): son resistentes, se reproducen con facilidad y toleran un rango de parámetros más amplio que las Caridinas.",
+        a: "Las Neocaridinas (Red Cherry, Bloody Mary, Blue Velvet, Yellow Fire): son resistentes, se reproducen con facilidad y toleran un rango de parámetros más amplio que las Caridinas.",
       },
       {
         q: "¿Cuántos litros necesitan las gambitas?",
@@ -465,7 +465,7 @@ export const blogPosts = [
       },
       {
         q: "¿Qué gambitas pueden vivir con un Betta?",
-        a: "Las Neocaridinas, como Cherry Red, Bloody Mary, Blue Velvet o Yellow Fire. Las Caridinas necesitan agua de ósmosis y un pH entre 5.5 y 6.5, que no es lo que necesita un Betta.",
+        a: "Las Neocaridinas, como Red Cherry, Bloody Mary, Blue Velvet o Yellow Fire. Las Caridinas necesitan agua de ósmosis y un pH entre 5.5 y 6.5, que no es lo que necesita un Betta.",
       },
       {
         q: "¿Cuántos litros necesito para tener un Betta con gambitas?",

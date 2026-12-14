@@ -17,7 +17,7 @@ const CATEGORY_INFO = [
     name: "Invertebrados",
     seoTitle: "Gambitas: cuidados y gambarios",
     keywords:
-      "gambitas, gambas de acuario, neocaridinas, caridinas, gambario, cherry red, crystal red",
+      "gambitas, gambas de acuario, neocaridinas, caridinas, gambario, Red Cherry, crystal red",
     description:
       "Gambitas Neocaridina y Caridina: parámetros, montaje del gambario, alimentación y cómo tener una colonia sana.",
   },

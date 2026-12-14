@@ -319,7 +319,7 @@ export const speciesEn = {
     name: "Neocaridina shrimp",
     aliases: ["cherry shrimp", "red cherry", "blue dream"],
     intro:
-      "Cherry Red, Bloody Mary, Blue Velvet, Yellow Fire… They're the hardiest shrimp and the ones we recommend to start with.",
+      "Red Cherry, Bloody Mary, Blue Velvet, Yellow Fire… They're the hardiest shrimp and the ones we recommend to start with.",
   },
   caridina: {
     name: "Caridina shrimp",

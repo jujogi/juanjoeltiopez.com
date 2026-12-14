@@ -10,6 +10,8 @@ const nextConfig = {
     minimumCacheTTL: 60 * 60 * 24 * 30, // 30 días
   },
 
+  allowedDevOrigins: ['192.168.1.5'],
+
   // Compresión
   compress: true,
 

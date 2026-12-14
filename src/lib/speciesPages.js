@@ -17,7 +17,7 @@ export const speciesPages = [
   {
     id: "betta",
     withName: "el Betta macho",
-    text: "Cada Betta tiene ==su propio temperamento==: algunos ni miran a sus compañeros y otros persiguen todo lo que se mueve. Por eso casi todos los peces tranquilos salen **con cuidado**: se pueden juntar, pero obsérvalo los primeros días y ten un ==plan B== por si se pone agresivo. Lo que sí es un no: **otro Betta, los guramis, los peces de colas largas y los que muerden aletas**.",
+    text: "Cada Betta tiene ==su propio temperamento==: algunos ni miran a sus compañeros y otros persiguen todo lo que se mueve. Por eso casi todos los peces tranquilos salen **con cuidado**: se pueden juntar, pero obsérvalo los primeros días y ten un ==plan B== por si las cosas no salen como queremos. Lo que sí es un no: **otro Betta, los guramis, peces de colas largas y los que muerden aletas**.",
     posts: ["cuidado-pez-betta", "betta-y-gambitas-pueden-convivir"],
   },
   {
@@ -34,7 +34,7 @@ export const speciesPages = [
   {
     id: "tetra-neon",
     withName: "el Tetra neón",
-    text: "Es de los peces más fáciles de juntar: ==se lleva bien con casi todos== los peces pequeños y pacíficos, y entre más neones tengas, más tranquilos viven. Con un Betta macho va **con cuidado**, porque sus colores le pueden llamar la atención, y con gambitas ten en cuenta que ==se puede comer las crías==. Lo que sí es un no: **los peces grandes que se lo pueden comer, como el Escalar, el Oscar o la Arawana**.",
+    text: "Es de los peces más fáciles de juntar: ==se lleva bien con casi todos== los peces pequeños y pacíficos, y entre más neones tengas, más tranquilos viven. Con un Betta macho va **con cuidado**, porque sus colores y cola larga le pueden llamar la atención, y con gambitas ten en cuenta que ==se puede comer las crías==. Lo que sí es un no: **los peces grandes que se lo pueden comer, como el Escalar, el Oscar o la Arawana**.",
     posts: [
       "plantas-naturales-acuario",
       "paisajismo-acuatico-guia",
@@ -81,7 +81,7 @@ export const speciesPages = [
   {
     id: "goldfish",
     withName: "el Goldfish",
-    text: "Es de agua fría, así que ==no comparte temperatura== con casi ningún pez tropical. Lo ideal es tenerlo **solo con otros Goldfish**, en un acuario grande y con buen filtro. Si quieres compañía, los caracoles grandes, como la Neritina o el Caracol manzano, ==sí le sirven==.",
+    text: "Es de agua fría, así que ==no comparte temperatura== con casi ningún pez tropical. Lo ideal es tenerlo **solo con otros Goldfish**, en un acuario grande y con buen filtro. Si quieres compañía, los caracoles grandes, como los Neritina o el Caracol manzano, pueden ser una ==buena opción==.",
     posts: [
       "mantenimiento-filtro-algas",
       "mantenimiento-acuario-rutina",
